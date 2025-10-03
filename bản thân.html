@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giới thiệu – Trương Gia Bảo</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background-color: #f0f2f5;
+      color: #333;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      color: #222;
+    }
+    header p {
+      color: #666;
+      font-size: 1.1em;
+    }
+
+    .about {
+      margin-bottom: 40px;
+    }
+
+    .about img {
+      max-width: 180px;
+      border-radius: 50%;
+      display: block;
+      margin: 0 auto 20px auto;
+      object-fit: cover;
+    }
+
+    .section-title {
+      font-size: 1.6em;
+      border-bottom: 3px solid #ddd;
+      padding-bottom: 6px;
+      margin-bottom: 20px;
+      color: #444;
+    }
+
+    .skills ul,
+    .projects ul,
+    .contact ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .skills ul li,
+    .projects ul li {
+      position: relative;
+      padding-left: 25px;
+      margin-bottom: 8px;
+    }
+
+    .skills ul li::before,
+    .projects ul li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: #007BFF;
+      font-weight: bold;
+    }
+
+    .contact ul li {
+      margin-bottom: 10px;
+    }
+
+    .contact a {
+      color: #007BFF;
+      text-decoration: none;
+    }
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      color: #777;
+      font-size: 0.9em;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        margin: 20px;
+        padding: 20px;
+      }
+      header h1 {
+        font-size: 2em;
+      }
+      .section-title {
+        font-size: 1.4em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Trương Gia Bảo</h1>
+      <p>Học sinh & Designer (tương lai 😊)</p>
+    </header>
+
+    <section class="about">
+      <img src="avatar.jpg" alt="Ảnh của Trương Gia Bảo" />
+      <p>Xin chào! Mình là <strong>Gia Bảo</strong>. Mình vẫn đang trên hành trình tìm hiểu những điều mình đam mê và khám phá nhiều thứ mới. Mỗi ngày mình cố gắng học thêm, vẽ thêm, code thêm… mong rằng sẽ tạo ra cái gì đó có ích cho bản thân và người khác.</p>
+    </section>
+
+    <section class="skills">
+      <div class="section-title">Kỹ năng & Sở thích</div>
+      <ul>
+        <li>HTML, CSS, JavaScript cơ bản</li>
+        <li>Thiết kế đồ họa (Photoshop, Illustrator cơ bản)</li>
+        <li>Vẽ minh hoạ, sáng tạo ý tưởng</li>
+        <li>Học hỏi nhanh, tự tìm hiểu tài liệu</li>
+      </ul>
+    </section>
+
+    <section class="projects">
+      <div class="section-title">Dự án / Thành tựu</div>
+      <p>Dù vẫn đang học, mình đã tham gia/hoàn thành:</p>
+      <ul>
+        <li>Dự án cá nhân web giới thiệu bản thân</li>
+        <li>Bài tập lớn môn thiết kế đồ họa</li>
+        <li>Dự án nhỏ cùng bạn bè — ví dụ làm poster, banner…</li>
+      </ul>
+    </section>
+
+    <section class="contact">
+      <div class="section-title">Liên hệ</div>
+      <ul>
+        <li>Email: <a href="mailto:beorz1291@example.com">beorz1291@example.com</a></li>
+        <li>Số điện thoại: +84 0123 456 789</li>
+        <li>Facebook: <a href="https://www.facebook.com/beorz1298" target="_blank">facebook.com/beorz1298</a></li>
+        <li>LinkedIn: <a href="#" target="_blank">linkedin.com/yourprofile</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      &copy; 2025 — Trương Gia Bảo. All rights reserved.
+    </footer>
+  </div>
+
+</body>
+</html>
